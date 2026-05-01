@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Flamingo Guest House offers comfortable rooms, dining, events, and entertainment in a warm, vibrant setting."
+    />
+    <title>Flamingo Guest House</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Flamingo Guest House home">
+          <span class="brand-mark">F</span>
+          <span>Flamingo Guest House</span>
+        </a>
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#rooms">Rooms</a>
+          <a href="#events">Events</a>
+          <a href="#kitchen">Kitchen</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#explore">Explore</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="nav-cta" href="https://wa.me/263772286031">Book</a>
+        <button class="menu-button" id="openMenu" type="button" aria-label="Open navigation">Menu</button>
+      </header>
+
+      <div class="mobile-menu" id="mobileMenu" hidden>
+        <button class="close-button" id="closeMenu" type="button" aria-label="Close navigation">Close</button>
+        <a href="#rooms">Rooms</a>
+        <a href="#events">Events</a>
+        <a href="#kitchen">Kitchen</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#explore">Explore</a>
+        <a href="#contact">Contact</a>
+        <a href="https://wa.me/263772286031">Book on WhatsApp</a>
+      </div>
+
+      <main>
+        <section
+          id="home"
+          class="hero"
+          style="background-image: linear-gradient(90deg, rgba(15, 17, 20, 0.78), rgba(15, 17, 20, 0.28)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1800&auto=format&fit=crop')"
+        >
+          <div class="hero-content">
+            <p class="eyebrow">Accommodation, dining and events</p>
+            <h1>Flamingo Guest House</h1>
+            <p class="hero-copy">
+              A warm destination for comfortable stays, intimate celebrations,
+              good food, and relaxed entertainment.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-button" href="https://wa.me/263772286031">Book on WhatsApp</a>
+              <a class="secondary-button" href="#rooms">View Rooms</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="intro section">
+          <div>
+            <p class="eyebrow">Welcome</p>
+            <h2>Everything you need in one inviting place.</h2>
+          </div>
+          <p>
+            Flamingo Guest House brings together accommodation, food, events,
+            and entertainment with a personal touch. Stay the night, host a
+            celebration, plan a meeting, or gather for a relaxed evening.
+          </p>
+        </section>
+
+        <section class="feature-strip">
+          <article class="feature"><h3>6 Rooms</h3><p>Options for solo travelers, couples, and groups.</p></article>
+          <article class="feature"><h3>Events</h3><p>Weddings, parties, meetings, movie nights, and karaoke.</p></article>
+          <article class="feature"><h3>Kitchen</h3><p>Breakfast, lunch, dinner, and braai experiences.</p></article>
+          <article class="feature"><h3>Comfort</h3><p>A friendly base for short visits and longer stays.</p></article>
+        </section>
+
+        <section id="rooms" class="section tinted">
+          <div class="section-heading">
+            <p class="eyebrow">Stay</p>
+            <h2>Rooms</h2>
+            <p>Choose the space that fits your visit, then message us directly to confirm availability.</p>
+          </div>
+          <div class="room-grid">
+            <article class="room-card clickable-card" data-room="Flamingo" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1200&auto=format&fit=crop" alt="Flamingo room"><div><h3>Flamingo</h3><p>Spacious comfort for a relaxed stay.</p><span>$65/night</span><small>View details and photos</small></div></article>
+            <article class="room-card clickable-card" data-room="Sapphire Swan" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=1200&auto=format&fit=crop" alt="Sapphire Swan room"><div><h3>Sapphire Swan</h3><p>Bright, calm, and ideal for business guests.</p><span>$50/night</span><small>View details and photos</small></div></article>
+            <article class="room-card clickable-card" data-room="Crowned Crane" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200&auto=format&fit=crop" alt="Crowned Crane room"><div><h3>Crowned Crane</h3><p>A welcoming room for restful nights.</p><span>$50/night</span><small>View details and photos</small></div></article>
+            <article class="room-card clickable-card" data-room="Pelican" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1598928636135-d146006ff4be?q=80&w=1200&auto=format&fit=crop" alt="Pelican room"><div><h3>Pelican</h3><p>Simple, neat, and comfortable.</p><span>$45/night</span><small>View details and photos</small></div></article>
+            <article class="room-card clickable-card" data-room="Sparrow" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop" alt="Sparrow room"><div><h3>Sparrow</h3><p>A budget-friendly private room.</p><span>$30/night</span><small>View details and photos</small></div></article>
+            <article class="room-card clickable-card" data-room="The Nest" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1200&auto=format&fit=crop" alt="The Nest room"><div><h3>The Nest</h3><p>Premium space for extra comfort.</p><span>$70/night</span><small>View details and photos</small></div></article>
+          </div>
+        </section>
+
+        <section id="events" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Gather</p>
+            <h2>Events</h2>
+            <p>From quiet business sessions to joyful celebrations, the space can adapt to the occasion.</p>
+          </div>
+          <div class="card-grid">
+            <article class="image-card"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop" alt="Wedding venue"><div><h3>Wedding Venue</h3><p>Elegant intimate weddings with beautiful setups and memorable experiences.</p></div></article>
+            <article class="image-card"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200&auto=format&fit=crop" alt="Private event"><div><h3>Private Events</h3><p>Birthdays, anniversaries, private parties, and celebrations with friends and family.</p></div></article>
+            <article class="image-card"><img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1200&auto=format&fit=crop" alt="Business meeting"><div><h3>Business Meetings</h3><p>Professional spaces for workshops, conferences, and strategy sessions.</p></div></article>
+            <article class="image-card"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1200&auto=format&fit=crop" alt="Movie night"><div><h3>Movie Nights</h3><p>Relax with exciting indoor and outdoor movie night experiences.</p></div></article>
+            <article class="image-card"><img src="https://images.unsplash.com/photo-1511882150382-421056c89033?q=80&w=1200&auto=format&fit=crop" alt="Games and chillouts"><div><h3>Games & Chillouts</h3><p>Dart boards, games, music, and unforgettable social vibes.</p></div></article>
+            <article class="image-card"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?q=80&w=1200&auto=format&fit=crop" alt="Karaoke night"><div><h3>Karaoke Nights</h3><p>Fun karaoke evenings filled with laughter and entertainment.</p></div></article>
+          </div>
+        </section>
+
+        <section id="kitchen" class="section kitchen">
+          <div class="section-heading">
+            <p class="eyebrow">Taste</p>
+            <h2>The Kitchen</h2>
+            <p>Fresh meals and familiar favorites for overnight guests, event visitors, and local gatherings.</p>
+          </div>
+          <div class="meal-grid">
+            <article class="meal-card clickable-card" data-meal="Breakfast" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?q=80&w=1200&auto=format&fit=crop" alt="Breakfast"><div><h3>Breakfast</h3><p>Fresh coffee, tea, eggs, toast, cereals, fruit, and morning specials.</p><small>View simple menu</small></div></article>
+            <article class="meal-card clickable-card" data-meal="Lunch" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop" alt="Lunch"><div><h3>Lunch</h3><p>Tasty traditional and modern meals perfect for business guests and travelers.</p><small>View simple menu</small></div></article>
+            <article class="meal-card clickable-card" data-meal="Dinner" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1200&auto=format&fit=crop" alt="Dinner"><div><h3>Dinner</h3><p>Relaxed evening dining with grills, braai experiences, and delicious dishes.</p><small>View simple menu</small></div></article>
+          </div>
+        </section>
+
+        <section id="gallery" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Look Around</p>
+            <h2>Gallery</h2>
+            <p>A glimpse of the comfort, food, and social spaces guests can enjoy.</p>
+          </div>
+          <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=1200&auto=format&fit=crop" alt="Guesthouse interior">
+            <img src="https://images.unsplash.com/photo-1496417263034-38ec4f0b665a?q=80&w=1200&auto=format&fit=crop" alt="Guesthouse room">
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1200&auto=format&fit=crop" alt="Event setting">
+            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1200&auto=format&fit=crop" alt="Dining setting">
+            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1200&auto=format&fit=crop" alt="Social dining">
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=1200&auto=format&fit=crop" alt="Celebration table">
+          </div>
+        </section>
+
+        <section id="explore" class="section explore-section">
+          <div class="section-heading">
+            <p class="eyebrow">Explore Mvurwi</p>
+            <h2>Interesting Things Nearby</h2>
+            <p>Helpful ideas for guests who want to look around the area during their stay. We can replace these with exact partner spots, distances, and photos later.</p>
+          </div>
+          <div class="explore-grid">
+            <article class="explore-card">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Countryside landscape">
+              <div><h3>Scenic Drives</h3><p>Enjoy quiet roads, farmland views, and relaxed countryside scenery around Mvurwi.</p></div>
+            </article>
+            <article class="explore-card">
+              <img src="https://images.unsplash.com/photo-1518600506278-4e8ef466b810?q=80&w=1200&auto=format&fit=crop" alt="Local market produce">
+              <div><h3>Local Markets</h3><p>Visit nearby shops and market areas for fresh produce, local essentials, and a feel for everyday life.</p></div>
+            </article>
+            <article class="explore-card">
+              <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop" alt="Friends relaxing outdoors">
+              <div><h3>Day Outings</h3><p>Ask the team for local recommendations for casual visits, family outings, and short trips nearby.</p></div>
+            </article>
+            <article class="explore-card">
+              <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1200&auto=format&fit=crop" alt="Outdoor dining">
+              <div><h3>Food & Social Spots</h3><p>Discover places for a meal, a drink, or an easy social afternoon while staying at the guesthouse.</p></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section terms-section">
+          <div class="section-heading">
+            <p class="eyebrow">Good To Know</p>
+            <h2>House Rules & Terms</h2>
+            <p>Short, practical terms for guests. These can be expanded later when you are ready for full booking forms and policies.</p>
+          </div>
+          <div class="terms-grid">
+            <article><h3>Check-in & Check-out</h3><p>Check-in is from 2:00 PM. Check-out is by 10:00 AM unless a late check-out is arranged in advance.</p></article>
+            <article><h3>Payments</h3><p>Bookings are confirmed after availability is checked and payment or deposit arrangements are agreed with management.</p></article>
+            <article><h3>Refunds</h3><p>Refunds depend on notice period, booking type, and event arrangements. Please confirm cancellation terms before paying.</p></article>
+            <article><h3>Guest Conduct</h3><p>Guests are asked to respect other visitors, property, quiet hours, and any event-specific rules shared before arrival.</p></article>
+          </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+          <div>
+            <p class="eyebrow">Ready to book?</p>
+            <h2>Contact Flamingo Guest House</h2>
+            <p>Message us on WhatsApp for room availability, event bookings, and kitchen enquiries.</p>
+          </div>
+          <div class="contact-card">
+            <p>WhatsApp: +263 772 286 031</p>
+            <p>Location details available on request</p>
+            <p>Accommodation, events, food, and entertainment</p>
+            <a class="primary-button" href="https://wa.me/263772286031">Book on WhatsApp</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="modal-overlay" id="roomModal" hidden>
+      <section class="modal-panel room-modal-panel" role="dialog" aria-modal="true" aria-labelledby="roomModalTitle">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close room details">Close</button>
+        <div class="modal-gallery">
+          <button class="gallery-button" type="button" id="prevRoomImage" aria-label="Previous room photo">Prev</button>
+          <img id="roomModalImage" src="" alt="">
+          <button class="gallery-button" type="button" id="nextRoomImage" aria-label="Next room photo">Next</button>
+        </div>
+        <div class="modal-content">
+          <p class="eyebrow" id="roomModalPrice"></p>
+          <h2 id="roomModalTitle"></h2>
+          <p id="roomModalDescription"></p>
+          <h3>Amenities</h3>
+          <ul class="amenity-list" id="roomAmenities"></ul>
+          <a class="primary-button" id="roomBookingButton" href="https://wa.me/263772286031">Book this room</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="modal-overlay" id="mealModal" hidden>
+      <section class="modal-panel meal-modal-panel" role="dialog" aria-modal="true" aria-labelledby="mealModalTitle">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close menu">Close</button>
+        <div class="modal-gallery meal-gallery">
+          <button class="gallery-button" type="button" id="prevMealImage" aria-label="Previous meal photo">Prev</button>
+          <img id="mealModalImage" src="" alt="">
+          <button class="gallery-button" type="button" id="nextMealImage" aria-label="Next meal photo">Next</button>
+        </div>
+        <div class="modal-content">
+          <p class="eyebrow">Simple Menu</p>
+          <h2 id="mealModalTitle"></h2>
+          <p id="mealModalDescription"></p>
+          <ul class="menu-list" id="mealMenuItems"></ul>
+          <a class="primary-button" id="mealWhatsappButton" href="https://wa.me/263772286031">Ask about this menu</a>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      const roomDetails = {
+        "Flamingo": {
+          price: "$65/night",
+          description: "Our signature room, suited for guests who want a little more space and comfort during their stay.",
+          amenities: ["Queen bed", "Private bathroom", "Fresh linen", "Work desk", "Tea station", "Wi-Fi access"],
+          images: [
+            "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?q=80&w=1200&auto=format&fit=crop"
+          ]
+        },
+        "Sapphire Swan": {
+          price: "$50/night",
+          description: "A bright, peaceful room for business travelers, couples, or guests visiting for a short stay.",
+          amenities: ["Double bed", "Private bathroom", "Desk space", "Wardrobe", "Fresh towels", "Wi-Fi access"],
+          images: [
+            "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1615874694520-474822394e73?q=80&w=1200&auto=format&fit=crop"
+          ]
+        },
+        "Crowned Crane": {
+          price: "$50/night",
+          description: "A comfortable room with a calm feel, perfect after a long journey or busy day.",
+          amenities: ["Double bed", "Private bathroom", "Bedside lighting", "Fresh linen", "Storage space", "Wi-Fi access"],
+          images: [
+            "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop"
+          ]
+        },
+        "Pelican": {
+          price: "$45/night",
+          description: "Simple, clean, and practical for guests who need a comfortable private room at a good price.",
+          amenities: ["Double bed", "Bathroom access", "Fresh towels", "Wardrobe", "Charging points", "Wi-Fi access"],
+          images: [
+            "https://images.unsplash.com/photo-1598928636135-d146006ff4be?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1560448075-bb485b067938?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?q=80&w=1200&auto=format&fit=crop"
+          ]
+        },
+        "Sparrow": {
+          price: "$30/night",
+          description: "A budget-friendly option for solo travelers or guests needing a neat place to rest.",
+          amenities: ["Single or compact bed", "Fresh linen", "Towels", "Charging point", "Shared facilities where applicable", "Wi-Fi access"],
+          images: [
+            "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1600210492493-0946911123ea?q=80&w=1200&auto=format&fit=crop"
+          ]
+        },
+        "The Nest": {
+          price: "$70/night",
+          description: "Our premium room for guests who want the most comfortable and spacious stay available.",
+          amenities: ["Large bed", "Private bathroom", "Lounge feel", "Tea station", "Extra storage", "Wi-Fi access"],
+          images: [
+            "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1609949279531-cf48d64bed89?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?q=80&w=1200&auto=format&fit=crop"
+          ]
+        }
+      };
+
+      const mealDetails = {
+        "Breakfast": {
+          description: "A simple morning menu for guests who want a relaxed start before travel, work, or events.",
+          items: ["Tea or coffee", "Eggs with toast", "Cereal and milk", "Fresh fruit", "Breakfast special on request"],
+          images: [
+            "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1484723091739-30a097e8f929?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1493770348161-369560ae357d?q=80&w=1200&auto=format&fit=crop"
+          ]
+        },
+        "Lunch": {
+          description: "Comfortable midday meals for visitors, business guests, and small groups.",
+          items: ["Chicken and rice", "Beef stew and sadza", "Fresh salad plate", "Burger and chips", "Daily chef special"],
+          images: [
+            "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop"
+          ]
+        },
+        "Dinner": {
+          description: "Evening meals with warm, filling options and relaxed guesthouse dining.",
+          items: ["Braai plate", "Grilled chicken", "Steak and sides", "Vegetable option", "Dessert on request"],
+          images: [
+            "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1529042410759-befb1204b468?q=80&w=1200&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1200&auto=format&fit=crop"
+          ]
+        }
+      };
+
+      const openMenu = document.getElementById("openMenu");
+      const closeMenu = document.getElementById("closeMenu");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const roomModal = document.getElementById("roomModal");
+      const mealModal = document.getElementById("mealModal");
+      let activeRoom = null;
+      let activeImageIndex = 0;
+      let activeMeal = null;
+      let activeMealImageIndex = 0;
+
+      openMenu.addEventListener("click", () => {
+        mobileMenu.hidden = false;
+      });
+      closeMenu.addEventListener("click", () => {
+        mobileMenu.hidden = true;
+      });
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.hidden = true;
+        });
+      });
+
+      function whatsappLink(message) {
+        return `https://wa.me/263772286031?text=${encodeURIComponent(message)}`;
+      }
+
+      function openRoom(roomName) {
+        activeRoom = roomDetails[roomName];
+        activeImageIndex = 0;
+        document.getElementById("roomModalTitle").textContent = roomName;
+        document.getElementById("roomModalPrice").textContent = activeRoom.price;
+        document.getElementById("roomModalDescription").textContent = activeRoom.description;
+        document.getElementById("roomBookingButton").href = whatsappLink(`Hi, can I inquire about the ${roomName} room at Flamingo Guest House?`);
+        document.getElementById("roomAmenities").innerHTML = activeRoom.amenities.map((item) => `<li>${item}</li>`).join("");
+        updateRoomImage();
+        roomModal.hidden = false;
+      }
+
+      function updateRoomImage() {
+        const image = document.getElementById("roomModalImage");
+        image.src = activeRoom.images[activeImageIndex];
+        image.alt = `${document.getElementById("roomModalTitle").textContent} photo ${activeImageIndex + 1}`;
+      }
+
+      function openMeal(mealName) {
+        activeMeal = mealDetails[mealName];
+        activeMealImageIndex = 0;
+        document.getElementById("mealModalTitle").textContent = mealName;
+        document.getElementById("mealModalDescription").textContent = activeMeal.description;
+        document.getElementById("mealMenuItems").innerHTML = activeMeal.items.map((item) => `<li>${item}</li>`).join("");
+        document.getElementById("mealWhatsappButton").href = whatsappLink(`Hi, can I inquire about the ${mealName.toLowerCase()} menu at Flamingo Guest House?`);
+        updateMealImage();
+        mealModal.hidden = false;
+      }
+
+      function updateMealImage() {
+        const image = document.getElementById("mealModalImage");
+        image.src = activeMeal.images[activeMealImageIndex];
+        image.alt = `${document.getElementById("mealModalTitle").textContent} photo ${activeMealImageIndex + 1}`;
+      }
+
+      document.querySelectorAll("[data-room]").forEach((card) => {
+        card.addEventListener("click", () => openRoom(card.dataset.room));
+        card.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openRoom(card.dataset.room);
+          }
+        });
+      });
+
+      document.querySelectorAll("[data-meal]").forEach((card) => {
+        card.addEventListener("click", () => openMeal(card.dataset.meal));
+        card.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openMeal(card.dataset.meal);
+          }
+        });
+      });
+
+      document.getElementById("prevRoomImage").addEventListener("click", () => {
+        activeImageIndex = (activeImageIndex - 1 + activeRoom.images.length) % activeRoom.images.length;
+        updateRoomImage();
+      });
+
+      document.getElementById("nextRoomImage").addEventListener("click", () => {
+        activeImageIndex = (activeImageIndex + 1) % activeRoom.images.length;
+        updateRoomImage();
+      });
+
+      document.getElementById("prevMealImage").addEventListener("click", () => {
+        activeMealImageIndex = (activeMealImageIndex - 1 + activeMeal.images.length) % activeMeal.images.length;
+        updateMealImage();
+      });
+
+      document.getElementById("nextMealImage").addEventListener("click", () => {
+        activeMealImageIndex = (activeMealImageIndex + 1) % activeMeal.images.length;
+        updateMealImage();
+      });
+
+      document.querySelectorAll("[data-close-modal]").forEach((button) => {
+        button.addEventListener("click", () => {
+          roomModal.hidden = true;
+          mealModal.hidden = true;
+        });
+      });
+
+      document.querySelectorAll(".modal-overlay").forEach((overlay) => {
+        overlay.addEventListener("click", (event) => {
+          if (event.target === overlay) {
+            overlay.hidden = true;
+          }
+        });
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          roomModal.hidden = true;
+          mealModal.hidden = true;
+        }
+      });
+    </script>
+  </body>
+</html>
